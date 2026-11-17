@@ -1,0 +1,9 @@
+sapservice<SAPSID>
+sapadm
+<SAPSID>adm
+sqd<SAPSID>
+sap<SAPSID>db
+<SAPSID>
+sapr3
+sapsr3
+ora<SAPSID>
