@@ -1,12 +1,12 @@
 # Index
 
-An overview of every list in this repository with its line count. Generated from the tree.
+Daftar seluruh list dalam repositori ini beserta jumlah barisnya. Dihasilkan otomatis dari struktur tree.
 
-**Total: 3,038 files, 171,708,470 lines.**
+**Total: 3,038 berkas, 171,708,470 baris.**
 
-## Discovery-and-Fuzzing (1779 files, 27,081,974 lines)
+## Discovery-and-Fuzzing (1779 berkas, 27,081,974 baris)
 
-| List | Lines |
+| Daftar | Baris |
 | --- | ---: |
 | `CMS-and-software/Other/AEM-Enum.txt` | 484 |
 | `CMS-and-software/Other/AdobeCQ-AEM.txt` | 257 |
@@ -1788,9 +1788,9 @@ An overview of every list in this repository with its line count. Generated from
 | `Specific-types/Python/8.py.txt` | 531 |
 | `Specific-types/Python/py.txt` | 64 |
 
-## Exploiting (222 files, 1,332,384 lines)
+## Exploiting (222 berkas, 1,332,384 baris)
 
-| List | Lines |
+| Daftar | Baris |
 | --- | ---: |
 | `Bypass/403-Forbidden/403_header_payloads.txt` | 42 |
 | `Bypass/403-Forbidden/403_url_payloads.txt` | 236 |
@@ -2015,9 +2015,9 @@ An overview of every list in this repository with its line count. Generated from
 | `XSS/xss_remote_payloads-https.txt` | 14 |
 | `XSS/xss_swf_fuzz.txt` | 24 |
 
-## Passwords (249 files, 65,480,014 lines)
+## Passwords (249 berkas, 65,480,014 baris)
 
-| List | Lines |
+| Daftar | Baris |
 | --- | ---: |
 | `Common-and-top/10-million-password-list-top-100.txt` | 101 |
 | `Common-and-top/10-million-password-list-top-1000.txt` | 1,000 |
@@ -2269,9 +2269,9 @@ An overview of every list in this repository with its line count. Generated from
 | `Wifi/Top4800-WPA-probable-v2.txt` | 4,800 |
 | `Wifi/Top62-WPA-probable-v2.txt` | 62 |
 
-## Usernames (87 files, 11,949,251 lines)
+## Usernames (87 berkas, 11,949,251 baris)
 
-| List | Lines |
+| Daftar | Baris |
 | --- | ---: |
 | `Common/CEH_Usernames.txt` | 238 |
 | `Common/CT-Usernames.txt` | 6 |
@@ -2361,9 +2361,9 @@ An overview of every list in this repository with its line count. Generated from
 | `Statistically-Likely/us-census-base-lists/mary-x1000.txt` | 1,000 |
 | `Statistically-Likely/us-census-base-lists/smith-x1000.txt` | 1,000 |
 
-## Subdomains (48 files, 29,322,445 lines)
+## Subdomains (48 berkas, 29,322,445 baris)
 
-| List | Lines |
+| Daftar | Baris |
 | --- | ---: |
 | `Large/268W_Subdomains.txt` | 2,680,534 |
 | `Large/2m-subdomains.txt` | 2,167,059 |
@@ -2414,9 +2414,9 @@ An overview of every list in this repository with its line count. Generated from
 | `Vhosts/vhost.txt` | 153 |
 | `Vhosts/virtual-host-wordlist.txt` | 556,638 |
 
-## Wordlists (395 files, 25,794,830 lines)
+## Wordlists (395 berkas, 25,794,830 baris)
 
-| List | Lines |
+| Daftar | Baris |
 | --- | ---: |
 | `Afrikaans/afrikaans-top18511-opensubtitles.txt` | 18,511 |
 | `Albanian/albanian-top50000-opensubtitles.txt` | 50,000 |
@@ -2814,9 +2814,9 @@ An overview of every list in this repository with its line count. Generated from
 | `Urdu/urdu-top9592-opensubtitles.txt` | 9,592 |
 | `Vietnamese/vietnamese-top50000-opensubtitles.txt` | 50,000 |
 
-## Other (258 files, 10,747,572 lines)
+## Other (258 berkas, 10,747,572 baris)
 
-| List | Lines |
+| Daftar | Baris |
 | --- | ---: |
 | `Infrastructure/All-Ipv4-ClassA-10.10.txt` | 64,516 |
 | `Infrastructure/All-Ipv4-ClassC-192.168.txt` | 64,516 |
