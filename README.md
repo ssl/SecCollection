@@ -1,12 +1,12 @@
 # SecCollection
 
-Selamat datang di `SecCollection`, kumpulan daftar keamanan siber yang dikumpulkan dari berbagai sumber, sudah disortir, dan dirapikan dalam satu repositori.
+SecCollection adalah kumpulan daftar keamanan siber yang dirangkum dari berbagai sumber dan sudah disortir.
 
 ## Gambaran umum
 
 Di sini kamu menemukan daftar CMS, ekploitasi, kata sandi, dan wordlist dalam beragam bahasa, semuanya dirangkum dari banyak kumpulan lain. Alasannya sederhana: menggalinya satu per satu dari berbagai situs memakan waktu.
 
-Kumpulan ini ditujukan untuk profesional, peneliti, dan siapa pun yang minat di bidang keamanan siber. Biasanya dipakai untuk pemindaian, pengujian, atau belajar dari daftar yang sudah ada.
+Ini untuk profesional, peneliti, atau siapa pun yang tertarik dengan keamanan siber. Biasanya dipakai buat memindai, menguji, atau sekadar belajar dari daftar yang sudah ada.
 
 Catatan: isi file daftar tidak diterjemahkan. Wordlist, payload, dan path adalah data, bukan teks, sehingga harus tetap utuh. Yang diterjemahkan hanyalah dokumentasinya.
 
@@ -25,11 +25,11 @@ Catatan: isi file daftar tidak diterjemahkan. Wordlist, payload, dan path adalah
 ## Konvensi
 
 - Nama folder dan file tidak memakai spasi, jadi path bisa langsung dipakai di baris perintah tanpa kutip. Satu-satunya pengecualian adalah `Exploiting/File-upload/`, di mana nama file aneh itu sendiri adalah payloadnya.
-- Kalau beberapa daftar memakai nama sama, variannya memakai jumlah baris sebagai sufiks, misalnya `common.txt`, `common-949.txt`, dan `common-4613.txt`, atau `xss-22k.txt`.
+- Kalau beberapa daftar memakai nama sama, variannya menambahkan jumlah baris sebagai sufiks, misalnya `common.txt`, `common-949.txt`, dan `common-4613.txt`, atau `xss-22k.txt`.
 - Daftar teks memakai line ending Unix.
 - `Passwords/Dumps/rockyou.txt` dan `rockyou-2.txt` adalah dua separuh satu daftar, dipisah agar tetap di bawah batas 100 MB per file di GitHub. Gabungkan keduanya kalau butuh daftar lengkap.
 - Daftar hanya berisi entri. Komentar dan metadata header (`# ...`) sudah dibersihkan.
 
 ## Kontribusi
 
-Kontribusi yang membuat daftar di repositori ini lebih berkualitas dan lebih beragam selalu diterima. Kalau mau menambah atau memperbaiki sesuatu, silakan buka pull request.
+Kalau ada daftar yang bisa ditambah atau diperbaiki, pull request sudah pas.
