@@ -1,33 +1,35 @@
 # SecCollection
 
-Welcome to the `SecCollection` repository, a one-stop destination for high-quality cybersecurity lists.
+Selamat datang di `SecCollection`, kumpulan daftar keamanan siber yang dikumpulkan dari berbagai sumber, sudah disortir, dan dirapikan dalam satu repositori.
 
-## Overview
+## Gambaran umum
 
-This repository aims to provide a consolidated, sorted, and high-quality cybersecurity collection from various security lists, covering different aspects of security, like CMS lists, exploits, password lists, and wordlists in different languages.
+Di sini kamu menemukan daftar CMS, ekploitasi, kata sandi, dan wordlist dalam beragam bahasa, semuanya dirangkum dari banyak kumpulan lain. Alasannya sederhana: menggalinya satu per satu dari berbagai situs memakan waktu.
 
-This collection is geared towards professionals, researchers, and enthusiasts in the cybersecurity domain, providing them with a comprehensive set of resources to bolster their security posture and expand their arsenal of resources.
+Kumpulan ini ditujukan untuk profesional, peneliti, dan siapa pun yang minat di bidang keamanan siber. Biasanya dipakai untuk pemindaian, pengujian, atau belajar dari daftar yang sudah ada.
 
-## Collections
+Catatan: isi file daftar tidak diterjemahkan. Wordlist, payload, dan path adalah data, bukan teks, sehingga harus tetap utuh. Yang diterjemahkan hanyalah dokumentasinya.
 
-| Folder | Contents |
+## Koleksi
+
+| Folder | Isi |
 | --- | --- |
-| `Discovery-and-Fuzzing/` | Content discovery and fuzzing lists. `Mixed/` holds general-purpose lists (including the `Directories/` set), `CMS-and-software/` has one folder per product, `Specific-types/` is grouped by technology (PHP, ASP, JSP, API, ...), plus `Specific-extensions/`, `Specific-language/`, `Parameters/` and `Other/`. |
-| `Exploiting/` | Payload lists per attack class: `XSS/`, `SQL-injection/`, `Command-injection/`, `Template-injection/`, `LFI/`, `Path-traversal/`, `SSRF/`, `XML-and-XXE/`, `File-upload/`, `Open-redirect/`, `JSONP/`, `Bypass/`, `Stressing/` and `Other/`. |
-| `Passwords/` | `Common-and-top/`, `Default-Credentials/`, `Services/` (SSH, RDP, databases, routers, ...), `Wifi/`, `Webshells/`, `Corporate/`, `Specific-language/`, `Malware-and-honeypots/`, `Dumps/` (including `Leaked-databases/`) and `Other/`. |
-| `Usernames/` | `Common/`, `Default/`, `Names/` and `Statistically-Likely/`. |
-| `Subdomains/` | Grouped by size: `Small/` (under 10k lines), `Medium/` (10k to 500k) and `Large/` (over 500k), plus `Vhosts/`, `Scraped/` (lists harvested from certificate logs and websites) and `Other/`. |
-| `Wordlists/` | Dictionaries for about 60 languages, from English, Dutch, French, German and Russian to Arabic, Chinese, Japanese, Korean, Greek, Finnish, Hindi, Vietnamese and more. |
-| `Other/` | Miscellaneous resources: `Web/` (user agents, HTTP protocol), `Infrastructure/`, `SQLmap/`, `Security-Question-Answers/` and `Miscellaneous/`. |
+| `Discovery-and-Fuzzing/` | Daftar untuk penemuan konten dan fuzzing. `Mixed/` berisi daftar tujuan umum (termasuk set `Directories/`), `CMS-and-software/` punya satu folder per produk, `Specific-types/` dikelompokkan menurut teknologi (PHP, ASP, JSP, API, ...), lalu `Specific-extensions/`, `Specific-language/`, `Parameters/`, dan `Other/`. |
+| `Exploiting/` | Daftar payload per jenis serangan: `XSS/`, `SQL-injection/`, `Command-injection/`, `Template-injection/`, `LFI/`, `Path-traversal/`, `SSRF/`, `XML-and-XXE/`, `File-upload/`, `Open-redirect/`, `JSONP/`, `Bypass/`, `Stressing/`, dan `Other/`. |
+| `Passwords/` | `Common-and-top/`, `Default-Credentials/`, `Services/` (SSH, RDP, basis data, router, ...), `Wifi/`, `Webshells/`, `Corporate/`, `Specific-language/`, `Malware-and-honeypots/`, `Dumps/` (termasuk `Leaked-databases/`) dan `Other/`. |
+| `Usernames/` | `Common/`, `Default/`, `Names/`, dan `Statistically-Likely/`. |
+| `Subdomains/` | Dikelompokkan menurut ukuran: `Small/` (di bawah 10 ribu baris), `Medium/` (10 ribu sampai 500 ribu), dan `Large/` (di atas 500 ribu), serta `Vhosts/`, `Scraped/` (daftar yang diambil dari log sertifikat dan situs web), dan `Other/`. |
+| `Wordlists/` | Kosa kata untuk sekitar 60 bahasa, dari Inggris, Belanda, Prancis, Jerman, dan Rusia hingga Arab, Tiongkok, Jepang, Korea, Yunani, Finlandia, Hindi, Vietnam, dan masih banyak lagi. |
+| `Other/` | Sumber daya lain: `Web/` (user-agent, protokol HTTP), `Infrastructure/`, `SQLmap/`, `Security-Question-Answers/`, dan `Miscellaneous/`. |
 
-## Conventions
+## Konvensi
 
-- Folder and file names contain no spaces, so paths can be used on the command line without quoting. The only exception is `Exploiting/File-upload/`, where the unusual file names are the payload.
-- When several different lists share a name, the variants carry their line count as a suffix, for example `common.txt`, `common-949.txt` and `common-4613.txt`, or `xss-22k.txt`.
-- Text lists use Unix line endings.
-- `Passwords/Dumps/rockyou.txt` and `rockyou-2.txt` are two halves of one list, split to stay under GitHub's 100 MB file limit. Concatenate them to get the full list.
-- Lists hold entries only: comment and metadata headers (`# ...`) have been stripped.
+- Nama folder dan file tidak memakai spasi, jadi path bisa langsung dipakai di baris perintah tanpa kutip. Satu-satunya pengecualian adalah `Exploiting/File-upload/`, di mana nama file aneh itu sendiri adalah payloadnya.
+- Kalau beberapa daftar memakai nama sama, variannya memakai jumlah baris sebagai sufiks, misalnya `common.txt`, `common-949.txt`, dan `common-4613.txt`, atau `xss-22k.txt`.
+- Daftar teks memakai line ending Unix.
+- `Passwords/Dumps/rockyou.txt` dan `rockyou-2.txt` adalah dua separuh satu daftar, dipisah agar tetap di bawah batas 100 MB per file di GitHub. Gabungkan keduanya kalau butuh daftar lengkap.
+- Daftar hanya berisi entri. Komentar dan metadata header (`# ...`) sudah dibersihkan.
 
-## Contributing
+## Kontribusi
 
-All contributions that help improve the quality and diversity of the lists in this repository are welcome. Feel free to open a pull request with your contributions.
+Kontribusi yang membuat daftar di repositori ini lebih berkualitas dan lebih beragam selalu diterima. Kalau mau menambah atau memperbaiki sesuatu, silakan buka pull request.
